@@ -19,4 +19,4 @@ spec:
     syncOptions:
     - ServerSideApply=true
     - ApplyOutOfSyncOnly=true
-    - CreateNamespace=true
+#    - CreateNamespace=true

@@ -2,7 +2,7 @@ apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
   name: guestbook
-  namespace: psc-argocd-config-central
+  namespace: psc-argocd-deploy-des
 spec:
   destination:
     namespace: guestbook
